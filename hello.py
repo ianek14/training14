@@ -4,7 +4,8 @@ def przywitaj(imie):
 
 
 def main():
-    imiona = ["Ala", "Bartek"]
+    imiona = ["Ala", "Bartek"] 
+    print("Witaj w programie!")
     for imie in imiona:
         print(przywitaj(imie))
 
