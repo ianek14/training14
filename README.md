@@ -50,6 +50,9 @@
     checkout main
   	
     zmiana w powitanie
+
+
+zmiana readme
   	
     Commit&Push
   	
