@@ -6,6 +6,7 @@ def przywitaj(imie):
 def main():
     imiona = ["Ala", "Bartek"] 
     print("Witaj w programie!")
+    print("witaj w programie na branhu drugim")
     for imie in imiona:
         print(przywitaj(imie))
 
